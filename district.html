@@ -93,7 +93,7 @@
           no ClassSeats servers store student data, and cross-device synchronization is optional and fully user-controlled.
         </p>
         <p class="subhead">
-          ClassSeats operates minimal backend infrastructure for anonymous usage telemetry and optional license management. This infrastructure does not store, transmit, or process student records, classroom files, seating charts, attendance data, or student names.
+          ClassSeats operates minimal backend infrastructure for limited operational telemetry, educator account and license management, and separately authorized educator communications. This infrastructure does not store, transmit, or process student records, classroom files, seating charts, attendance data, or student names.
         </p>
 
         <div class="callout" style="margin: 18px 0 22px">
@@ -105,9 +105,9 @@
               <li><strong>Data storage:</strong> Local on the user’s device; optional sync to the user’s own Google Drive</li>
               <li><strong>Student data servers:</strong> None (no ClassSeats-hosted student data servers)</li>
               <li><strong>Google Drive scope (if enabled):</strong> <code>drive.file</code> (file-level access only)</li>
-              <li><strong>Authentication:</strong> Google OAuth (only when Drive sync is enabled)</li>
+              <li><strong>Authentication:</strong> Educator email verification codes; Google OAuth for optional Drive access</li>
               <li><strong>Offline use:</strong> Core app functions offline; sync requires internet</li>
-              <li><strong>Backend infrastructure:</strong> Minimal telemetry and optional email-based license management; no student data storage</li>
+              <li><strong>Backend infrastructure:</strong> Limited telemetry, educator account and license management, and authorized educator communications; no student data storage or processing</li>
             </ul>
           </div>
         </div>
@@ -186,9 +186,11 @@
         <h3>Does ClassSeats run analytics on student data?</h3>
         <p>
           No. ClassSeats is built to avoid ingesting student content into third-party analytics systems and does not run analytics on
-          student data. ClassSeats may collect anonymous installation identifiers for reliability and active installation measurement, but these identifiers do not contain student data.
+          student data. ClassSeats may collect installation identifiers and limited pseudonymous educator identifiers for reliability and active installation measurement, but these identifiers do not contain student data.
         </p>
 
+        <h3>Does ClassSeats send optional emails to teachers or students?</h3>
+        <p>ClassSeats may send optional educational resources, product guidance, and subscription information only to educators who explicitly choose to receive them. Educators may unsubscribe at any time. Students are not recipients, and no student or classroom data is used to deliver or personalize these communications.</p>
         <h2>6) Support</h2>
         <p>For district questions, pilot discussions, or rollout planning, contact:</p>
         <p>
