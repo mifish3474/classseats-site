@@ -12,6 +12,7 @@ const types = {
   ".json": "application/json; charset=utf-8",
   ".mp4": "video/mp4",
   ".png": "image/png",
+  ".webp": "image/webp",
   ".jpg": "image/jpeg",
   ".jpeg": "image/jpeg",
   ".txt": "text/plain; charset=utf-8",

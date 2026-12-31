@@ -671,13 +671,194 @@ h3{
   flex-wrap:wrap;
 }
 
-.footer-links a{
+.footer-links a,
+.footer-audiences a{
   text-decoration:none;
   font-weight: 800;
   font-size: 14px;
   color: var(--muted);
 }
 .footer-links a:hover{ color: var(--text); }
+
+.footer-audiences p{
+  margin: 0 0 4px;
+  font-weight: 800;
+}
+
+.footer-audiences a:hover,
+.footer-audiences a[aria-current="page"]{
+  color: var(--text);
+  text-decoration: underline;
+}
+
+/* ---------- Middle and high school ---------- */
+
+.hero.audience-hero{
+  padding: clamp(36px, 4.3vw, 56px) 0 clamp(34px, 3.7vw, 48px);
+}
+
+.audience-hero .hero-grid{
+  align-items: start;
+  row-gap: 20px;
+}
+
+.audience-hero .eyebrow{
+  display: inline-block;
+  max-width: 100%;
+  margin: 0 0 8px;
+  padding: 6px 12px;
+  border-color: rgba(109,40,217,.16);
+  background: #ede4ff;
+  color: var(--brand);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.35;
+  text-wrap: balance;
+}
+
+.audience-trust{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin: 14px 0 0;
+  padding: 0;
+  color: var(--muted);
+  font-size: 13px;
+  list-style: none;
+}
+
+.audience-trust li{
+  display: flex;
+  gap: 5px;
+  align-items: baseline;
+}
+
+.audience-trust span{
+  color: var(--brand);
+}
+
+.audience-hero .mediaCard--hero{
+  width: min(100%, 440px);
+}
+
+@media (max-width: 600px){
+  .audience-hero .eyebrow{
+    max-width: min(100%, 34ch);
+  }
+
+  .audience-hero .mediaCard--hero{
+    width: min(100%, 330px);
+  }
+}
+
+.audience-skip-link{
+  position: fixed;
+  z-index: 100;
+  top: 8px;
+  left: 8px;
+  padding: 8px 12px;
+  background: var(--surface);
+  color: var(--text);
+  transform: translateY(calc(-100% - 8px));
+}
+
+.audience-skip-link:focus{
+  transform: none;
+}
+
+.audience-figure,
+.audience-quote,
+.audience-quote blockquote{
+  margin: 0;
+}
+
+.audience-figure img{
+  height: auto;
+}
+
+.audience-figure figcaption,
+.audience-quote figcaption{
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.audience-showcase{
+  display: grid;
+  gap: 16px;
+}
+
+.audience-showcase .audience-figure{
+  width: 100%;
+  justify-self: center;
+}
+
+.audience-insights{
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px 24px;
+  margin: 0;
+  padding-left: 22px;
+}
+
+@media (max-width: 820px){
+  .audience-showcase .audience-figure{
+    max-width: 460px;
+  }
+}
+
+@media (min-width: 641px){
+  .audience-insights{
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1050px){
+  .audience-insights{
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+.audience-showcase > p,
+.audience-showcase > .cta-row{
+  margin: 0;
+}
+
+.audience-showcase .cta-row{
+  align-items: center;
+}
+
+#student-connections,
+#group-by-tags{
+  scroll-margin-top: 88px;
+}
+
+.audience-split{
+  align-items: center;
+}
+
+.audience-links{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  padding: 0;
+  list-style: none;
+}
+
+.audience-quote{
+  max-width: 780px;
+  margin-inline: auto;
+}
+
+.audience-quote p,
+.audience-card p:last-child,
+.audience-card ul:last-child{
+  margin-bottom: 0;
+}
+
+.audience-pricing{
+  padding: 24px;
+}
 
 /* ---------- Prose pages (Terms/Privacy/etc.) ---------- */
 
@@ -1072,12 +1253,14 @@ h3{
     margin: 0 0 18px;
   }
   .mobile-app-header .site-header .brand-mark,
-  .mobile-app-header .brand-mark{
+  .mobile-app-header .brand-mark,
+  .audience-header .brand-mark{
     width: 42px;
     height: 42px;
   }
   .mobile-app-header .site-header .brand-name,
-  .mobile-app-header .brand-name{
+  .mobile-app-header .brand-name,
+  .audience-header .brand-name{
     font-size: 30px;
   }
   .mobile-app-hero{
